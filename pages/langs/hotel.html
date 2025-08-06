@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel | K - LAO</title>
+  <link rel="stylesheet" href="../styles/layout.css" />
+</head>
+
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <img src="/assets/logo.png" alt="" />
+      <div class="profile">
+        <img src="../../assets/profile.jpg" alt="Profile" />
+        <h2 id="usernameDisplay">User</h2>
+        <p>MY PAGE</p>
+      </div>
+      <hr />
+      <nav>
+        <a href="../../community.html">COMMUNITY</a>
+        <a href="../../language.html">BASIC WORDS</a>
+        <a href="../../places.html">Tourist Attraction</a>
+      </nav>
+      <a href="index.html" class="logout">LOG OUT</a>
+    </aside>
+
+    <main class="main-content">
+      <a href="../../language.html">Back</a>
+      <hr />
+      <h1>HOTEL WORDS</h1>
+      <hr />
+      <table>
+        <thead>
+          <tr>
+            <th>English</th>
+            <th>Lao</th>
+            <th>Korean</th>
+            <th>Lao Pronunciation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>I have a reservation</td>
+            <td>ຂ້ອຍຈອງໄວ້ແລ້ວ</td>
+            <td>예약했어요</td>
+            <td>콰이 정 와이래우</td>
+          </tr>
+          <tr>
+            <td>I'd like to check in</td>
+            <td>ຂ້ອຍຢາກເຊັກອິນ</td>
+            <td>체크인하고 싶어요</td>
+            <td>콰이 약 체크인</td>
+          </tr>
+          <tr>
+            <td>Please give me the key</td>
+            <td>ນໍ້າຮ້ອນບໍ່ໄຫຼ</td>
+            <td>뜨거운 물이 안 나와요</td>
+            <td>남혼 버 라이</td>
+          </tr>
+          <tr>
+            <td>The hot water doesn't work</td>
+            <td>ຂ້ອຍຢາກຊື້ອັນນີ້</td>
+            <td>이거 사고 싶어요</td>
+            <td>커이 약 쓰으 안니</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </main>
+  </div>
+  <script>
+    const username = localStorage.getItem("loggedInUser");
+    if (username) {
+      document.getElementById("usernameDisplay").textContent = username;
+    } else {
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+
+</html>

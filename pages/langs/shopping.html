@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping | K - LAO</title>
+    <link rel="stylesheet" href="../styles/layout.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <img src="/assets/logo.png" alt="" />
+        <div class="profile">
+          <img src="../../assets/profile.jpg" alt="Profile" />
+          <h2 id="usernameDisplay">User</h2>
+          <p>MY PAGE</p>
+        </div>
+        <hr />
+        <nav>
+          <a href="../../community.html">COMMUNITY</a>
+          <a href="../../language.html">BASIC CONVERSATION</a>
+          <a href="../../places.html">Tourist Attraction</a>
+        </nav>
+        <a href="index.html" class="logout">LOG OUT</a>
+      </aside>
+
+      <main class="main-content">
+        <a href="../../language.html">Back</a>
+        <hr />
+        <h1>SHOPPING WORDS</h1>
+        <hr />
+        <table>
+          <thead>
+            <tr>
+              <th>English</th>
+              <th>Lao</th>
+              <th>Korean</th>
+              <th>Lao Pronunciation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>How much is this?</td>
+              <td>ອັນນີ້ເທົ່າໃດ?</td>
+              <td>이거 얼마예요?</td>
+              <td>안니 타오다이?</td>
+            </tr>
+            <tr>
+              <td>Please give me a discount</td>
+              <td>ຂໍລົດລາຄາແນ່?</td>
+              <td>할인 해주세요</td>
+              <td>코 롯 라카 내?</td>
+            </tr>
+            <tr>
+              <td>Do you have another color?</td>
+              <td>ມີສີອື່ນບໍ?</td>
+              <td>다른 색 있어요?</td>
+              <td>미 시 으른 버?</td>
+            </tr>
+            <tr>
+              <td>I want to buy this</td>
+              <td>ຂ້ອຍຢາກຊື້ອັນນີ້</td>
+              <td>이거 사고 싶어요</td>
+              <td>커이 약 쓰으 안니</td>
+            </tr>
+          </tbody>
+        </table>
+
+      </main>
+    </div>
+    <script>
+      const username = localStorage.getItem("loggedInUser");
+      if (username) {
+        document.getElementById("usernameDisplay").textContent = username;
+      } else {
+        window.location.href = "index.html";
+      }
+    </script>
+  </body>
+</html>

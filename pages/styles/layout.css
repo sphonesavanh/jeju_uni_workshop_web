@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9fb;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #f4ecfb;
+  border-right: 2px solid #a25be0;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar h1 {
+  color: #a25be0;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #a25be0;
+  margin-bottom: 10px;
+}
+
+.profile h2 {
+  font-size: 18px;
+  margin: 5px 0 0 0;
+}
+
+.profile p {
+  font-size: 13px;
+  color: #666;
+}
+
+nav {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+nav a:hover {
+  color: #a25be0;
+  transform: translateX(5px);
+}
+
+.logout {
+  color: red;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  text-align: center;
+  display: block;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px 50px;
+  background: white;
+  overflow-y: auto;
+}
+
+.search-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.search-container input {
+  padding: 10px 15px;
+  width: 300px;
+  border-radius: 8px 0 0 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-container button {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-left: none;
+  background: #a25be0;
+  color: white;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-container button:hover {
+  background: #8e48c1;
+}
+
+h1 {
+  font-size: 26px;
+  color: #4b007d;
+  margin: 20px 0 10px;
+  border-left: 6px solid #a25be0;
+  padding-left: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  text-align: center;
+  padding: 14px;
+  font-size: 15px;
+  border: 1px solid #e0e0e0;
+}
+
+th {
+  background: #a25be0;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f9f1ff;
+}
+
+a {
+  color: #a25be0;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 10px;
+}

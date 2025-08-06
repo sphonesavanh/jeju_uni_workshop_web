@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tourist Attraction | K-LAO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/places.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <img src="/assets/logo.png" alt="" />
+        <div class="profile">
+          <img src="assets/profile.jpg" alt="Profile" />
+          <h2 id="usernameDisplay">User</h2>
+          <a href="mypage.html">MY PAGE</a>
+        </div>
+        <hr />
+        <nav>
+          <a href="community.html">COMMUNITY</a>
+          <a href="language.html">BASIC CONVERSATION</a>
+          <a href="places.html">TOURIST ATTRACTION</a>
+        </nav>
+        <a href="index.html" class="logout">LOG OUT</a>
+      </aside>
+
+      <main class="main-content">
+        <section>
+          <h3>Tourist Attraction</h3>
+          <div class="grid">
+            <div class="card">
+              <img src="assets/thatluang.jpg" alt="Pha That Luang" />
+              <h4>Pha That Luang</h4>
+              <p>Vientiane's most important national monument and a symbol of Lao sovereignty and Buddhism.</p>
+            </div>
+        
+            <div class="card">
+              <img src="assets/kuangsi.jpg" alt="Kuang Si Falls" />
+              <h4>Kuang Si Falls</h4>
+              <p>A breathtaking multi-tiered waterfall near Luang Prabang surrounded by nature trails.</p>
+            </div>
+        
+            <div class="card">
+              <img src="assets/plain_of_jars.jpg" alt="Plain of Jars" />
+              <h4>Plain of Jars</h4>
+              <p>Mysterious ancient stone jars scattered across Xieng Khouang Plateau — a UNESCO site.</p>
+            </div>
+        
+            <div class="card">
+              <img src="assets/watphu.jpg" alt="Wat Phu" />
+              <h4>Wat Phu</h4>
+              <p>Ancient Khmer Hindu temple ruins in Champasak, offering a stunning view and history.</p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+    <script>
+      const username = localStorage.getItem("loggedInUser");
+      if (username) {
+        document.getElementById("usernameDisplay").textContent = username;
+      } else {
+        window.location.href = "index.html";
+      }
+    </script>
+  </body>
+</html>

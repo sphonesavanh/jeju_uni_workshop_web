@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel | K - LAO</title>
+    <link rel="stylesheet" href="../styles/layout.css" />
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <h1>K-LAO</h1>
+            <div class="profile">
+                <img src="../../assets/profile.jpg" alt="Profile" />
+                <h2 id="usernameDisplay">User</h2>
+                <p>MY PAGE</p>
+            </div>
+            <hr />
+            <nav>
+                <a href="../../community.html">COMMUNITY</a>
+                <a href="../../language.html">BASIC WORDS</a>
+                <a href="../../places.html">TOURIST ATTRACTION</a>
+            </nav>
+            <a href="index.html" class="logout">LOG OUT</a>
+        </aside>
+
+        <main class="main-content">
+            <a href="../../language.html">Back</a>
+            <hr />
+            <h1>HOSPITAL WORDS</h1>
+            <hr />
+            <table>
+                <thead>
+                    <tr>
+                        <th>English</th>
+                        <th>Korean</th>
+                        <th>Lao</th>
+                        <th>Lao Pronunciation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>I don't feel well</td>
+                        <td>몸이 안 좋아요</td>
+                        <td>ຂ້ອຍຮູ້ສຶກບໍ່ດີ</td>
+                        <td>콰이 후쑥 버디</td>
+                    </tr>
+                    <tr>
+                        <td>I have a headache</td>
+                        <td>머리가 아파요</td>
+                        <td>ຂ້ອຍເຈັບຫົວ</td>
+                        <td>콰이 쩝 후어</td>
+                    </tr>
+                    <tr>
+                        <td>Please give me some medicine</td>
+                        <td>약 주세요</td>
+                        <td>ຂໍຢາແນ່</td>
+                        <td>코 야 내</td>
+                    </tr>
+                    <tr>
+                        <td>Where is the hospital?</td>
+                        <td>병원은 어디에 있어요?</td>
+                        <td>ໂຮງໝໍຢູ່ໃສ?</td>
+                        <td>홍머 유 싸이?</td>
+                    </tr>
+                    <tr>
+                        <td>It's an emergency</td>
+                        <td>응급 상황이에요</td>
+                        <td>ເປັນການສຸກເສິນ</td>
+                        <td>뻰 깐쑥쏜</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </main>
+    </div>
+    <script>
+        const username = localStorage.getItem("loggedInUser");
+        if (username) {
+            document.getElementById("usernameDisplay").textContent = username;
+        } else {
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+
+</html>

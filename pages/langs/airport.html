@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel | K - LAO</title>
+    <link rel="stylesheet" href="../styles/layout.css" />
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <img src="/assets/logo.png" alt="" />
+            <div class="profile">
+                <img src="../../assets/profile.jpg" alt="Profile" />
+                <h2 id="usernameDisplay">User</h2>
+                <p>MY PAGE</p>
+            </div>
+            <hr />
+            <nav>
+                <a href="../../community.html">COMMUNITY</a>
+                <a href="../../language.html">BASIC WORDS</a>
+                <a href="../../places.html">Tourist Attraction</a>
+            </nav>
+            <a href="index.html" class="logout">LOG OUT</a>
+        </aside>
+
+        <main class="main-content">
+            <a href="../../language.html">Back</a>
+            <hr />
+            <h1>AIRPORT WORDS</h1>
+            <hr />
+            <table>
+                <thead>
+                    <tr>
+                        <th>English</th>
+                        <th>Korean</th>
+                        <th>Lao</th>
+                        <th>Lao Pronunciation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Please show your passport</td>
+                        <td>여권을 보여 주세요</td>
+                        <td>ຂໍເບິ່ງພາສປອດແນ່</td>
+                        <td>코 버릉 파스폿 내</td>
+                    </tr>
+                    <tr>
+                        <td>My baggage is missing</td>
+                        <td>짐이 없어졌어요</td>
+                        <td>ເຄື່ອງຂອງຂ້ອຍຫາບໍ່ເຫັນ</td>
+                        <td>크엉 콰이 하아 버 헨</td>
+                    </tr>
+                    <tr>
+                        <td>Here is my ticket</td>
+                        <td>비행기표 여기 있어요</td>
+                        <td>ນີ້ແມ່ນປີ້ຍົນຂອງຂ້ອຍ</td>
+                        <td>니 맨 삐은 콩 콰이</td>
+                    </tr>
+                    <tr>
+                        <td>Where is the boarding gate</td>
+                        <td>입국 목적은 관광입니다</td>
+                        <td>ປະຕູຂຶ້ນຍົນຢູ່ໃສ</td>
+                        <td>빠뚜 큰욘 유 싸이</td>
+                    </tr>
+                    <tr>
+                        <td>I came for sightseeing</td>
+                        <td>탑승구가 어디예요</td>
+                        <td>ຂ້ອຍມາທ່ອງທ່ຽວ</td>
+                        <td>콰이 마 통티여우</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </main>
+    </div>
+    <script>
+        const username = localStorage.getItem("loggedInUser");
+        if (username) {
+            document.getElementById("usernameDisplay").textContent = username;
+        } else {
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+
+</html>

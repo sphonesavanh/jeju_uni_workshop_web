@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel | K - LAO</title>
+    <link rel="stylesheet" href="../styles/layout.css" />
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <img src="/assets/logo.png" alt="" />
+            <div class="profile">
+                <img src="../../assets/profile.jpg" alt="Profile" />
+                <h2 id="usernameDisplay">User</h2>
+                <p>MY PAGE</p>
+            </div>
+            <hr />
+            <nav>
+                <a href="../../community.html">COMMUNITY</a>
+                <a href="../../language.html">BASIC WORDS</a>
+                <a href="../../places.html">TOURIST ATTRACTION</a>
+            </nav>
+            <a href="index.html" class="logout">LOG OUT</a>
+        </aside>
+
+        <main class="main-content">
+            <a href="../../language.html">Back</a>
+            <hr />
+            <h1>RESTAURANT WORDS</h1>
+            <hr />
+            <table>
+                <thead>
+                    <tr>
+                        <th>English</th>
+                        <th>Korean</th>
+                        <th>Lao</th>
+                        <th>Lao Pronunciation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Do you have any recommendations?</td>
+                        <td>추천 메뉴 있어요?</td>
+                        <td>ມີອາຫານແນະນຳບໍ່?</td>
+                        <td>미 아한 내남 버?</td>
+                    </tr>
+                    <tr>
+                        <td>Please make it not spicy</td>
+                        <td>맵지 않게 해 주세요</td>
+                        <td>ຂໍບໍ່ເຜັດ</td>
+                        <td>코 버펫</td>
+                    </tr>
+                    <tr>
+                        <td>Please give me some water</td>
+                        <td>물 좀 주세요</td>
+                        <td>ຂໍນໍ້າແນ່</td>
+                        <td>코 남 내</td>
+                    </tr>
+                    <tr>
+                        <td>Check please</td>
+                        <td>계산서 주세요</td>
+                        <td>ຂໍໃບເກັບເງິນ</td>
+                        <td>코 바이껩응은</td>
+                    </tr>
+                    <tr>
+                        <td>It was very delicious</td>
+                        <td>아주 맛있었어요</td>
+                        <td>ແຊບຫຼາຍ</td>
+                        <td>쌥라이</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </main>
+    </div>
+    <script>
+        const username = localStorage.getItem("loggedInUser");
+        if (username) {
+            document.getElementById("usernameDisplay").textContent = username;
+        } else {
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Home - K-LAO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/home.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <a href="home.html"><img src="/assets/logo.png" alt="" /></a>
+        <div class="profile">
+          <img src="assets/profile.jpg" alt="Profile" />
+          <h2 id="usernameDisplay">User</h2>
+          <p>MY PAGE</p>
+        </div>
+        <hr />
+        <nav>
+          <a href="community.html">COMMUNITY</a>
+          <a href="language.html">BASIC CONVERSATION</a>
+          <a href="places.html">TOURIST ATTRACTION</a>
+        </nav>
+        <a href="index.html" class="logout">LOG OUT</a>
+      </aside>
+
+      <main class="main-content">
+        <div class="search-container">
+          <input type="text" placeholder="Search..." />
+          <button><span>🔍</span></button>
+        </div>
+
+        <section>
+          <h3>COMMUNITY</h3>
+          <div class="grid">
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+          </div>
+        </section>
+
+        <section>
+          <h3>BASIC CONVERSATION</h3>
+          <div class="grid">
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+          </div>
+        </section>
+
+        <section>
+          <h3>Tourist Attraction</h3>
+          <div class="grid">
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+            <div class="card">TITLE 1</div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script>
+      const username = localStorage.getItem("loggedInUser");
+      if (username) {
+        document.getElementById("usernameDisplay").textContent = username;
+      } else {
+        window.location.href = "index.html";
+      }
+    </script>
+  </body>
+</html>

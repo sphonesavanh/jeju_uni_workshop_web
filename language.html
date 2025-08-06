@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basic words | K - Lao</title>
+  <link rel="stylesheet" href="styles/language.css" />
+</head>
+
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <img src="/assets/logo.png" alt="" />
+      <div class="profile">
+        <img src="assets/profile.jpg" alt="Profile" />
+        <h2 id="usernameDisplay">User</h2>
+        <p>MY PAGE</p>
+      </div>
+      <hr />
+      <nav>
+        <a href="community.html">COMMUNITY</a>
+        <a href="language.html">BASIC WORDS</a>
+        <a href="places.html">TOURIST ATTRACTION</a>
+      </nav>
+      <a href="index.html" class="logout">LOG OUT</a>
+    </aside>
+
+    <main class="main-content">
+      <section>
+        <div class="grid">
+          <a href="pages/langs/shopping.html">
+            <div class="card">SHOPPING</div>
+          </a>
+          <a href="pages/langs/hotel.html">
+            <div class="card">HOTEL</div>
+          </a>
+          <a href="pages/langs/hospital.html">
+            <div class="card">HOSPITAL</div>
+          </a>
+          <a href="pages/langs/restaurant.html">
+            <div class="card">RESTAURANT</div>
+          </a>
+          <a href="pages/langs/airport.html">
+            <div class="card">AIRPORT</div>
+          </a>
+          <a href="pages/langs/number.html">
+            <div class="card">NUMBER</div>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script>
+    const username = localStorage.getItem("loggedInUser");
+    if (username) {
+      document.getElementById("usernameDisplay").textContent = username;
+    } else {
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+
+</html>
